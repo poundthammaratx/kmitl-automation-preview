@@ -1,0 +1,25 @@
+1:"$Sreact.fragment"
+5:"/kmitl-automation-preview/_next/static/chunks/12zzghlqdi8c5.js"
+6:I[39756,["$5"],"default"]
+7:I[37457,["$5"],"default"]
+b:I[97367,["$5"],"OutletBoundary"]
+c:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[97367,["$5"],"$f"]
+11:"MetadataBoundary"
+12:I[97367,["$5"],"$11"]
+:HL["/kmitl-automation-preview/_next/static/chunks/3lxp8vodig3ra.css","style"]
+3:X
+9:X
+9:C
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[null,null,["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$3"}}]]
+4:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$3"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/kmitl-automation-preview/_next/static/chunks/3lxp8vodig3ra.css","precedence":"next"}],["$","script","script-0",{"src":"/kmitl-automation-preview/_next/static/chunks/12zzghlqdi8c5.js","async":true}]],["$","html",null,{"lang":"th","children":["$","body",null,{"children":["$","main",null,{"className":"HS70Aa_main","children":[["$","p",null,{"className":"HS70Aa_brand","children":["วิศวกรรมออโตเมชัน สจล."," · ",["$","span",null,{"lang":"en","children":"Automation Engineering, KMITL"}]]}],["$","div",null,{"className":"HS70Aa_grid","children":[["$","section",null,{"children":[["$","h1",null,{"children":"ไม่พบหน้าที่ต้องการ"}],["$","p",null,{"children":"หน้านี้อาจถูกย้ายหรือไม่มีอยู่"}],["$","a",null,{"className":"button","href":"/kmitl-automation-preview/","children":"กลับหน้าหลัก"}]]}],["$","section",null,{"lang":"en","children":[["$","h2",null,{"children":"Page not found"}],["$","p",null,{"children":"This page may have moved or may not exist."}],["$","a",null,{"className":"button button-secondary","href":"/kmitl-automation-preview/en/","children":"Back to home"}]]}]]}]]}]}]}]]}],"p":"$@2","v":null,"s":"$3"},"c":"$Q4"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ไม่พบหน้าที่ต้องการ | Page not found"}],["$","meta","1",{"name":"robots","content":"noindex, nofollow"}]]}]}],null]}],null]}],"p":"$@13","v":null,"s":"$3"}},"u":"$@14","b":"XCpQCQ8rwJ-VTOibnbEHu"}
+d:null
+3:300
+14:true
+3:C
+8:"$undefined"
+2:"$undefined"
+13:"$undefined"
+e:"$undefined"

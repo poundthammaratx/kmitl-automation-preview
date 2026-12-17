@@ -1,0 +1,9 @@
+:HL["/kmitl-automation-preview/_next/static/chunks/3lxp8vodig3ra.css","style"]
+:HC["/",""]
+:HL["/kmitl-automation-preview/_next/static/chunks/0r_bgxd_x873m.css","style"]
+:HL["/kmitl-automation-preview/media/brand/kmitl-seal.png","image"]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":"student-resources","h":96,"c":"$Q4"}]]
+2:[["children",{"s":"en","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"(en)","h":112,"c":"$Q2"}]]
+0:{"b":"XCpQCQ8rwJ-VTOibnbEHu","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
